@@ -30,4 +30,14 @@ If you plan on contributing to this project, you can fork the repo and make pull
 * `python manage.py make-migrations`
 * `python manage.py migrate`
 
+### Step 5: Setup the Social-Auth (Google)
+
+* `python manage.py initsocialapp` Answer the prompts to proceed
+
+### Step 6: Run the server
+
+* `python manage.py runserver`
+
+
+
 
