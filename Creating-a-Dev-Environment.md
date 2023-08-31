@@ -26,7 +26,7 @@ If you plan on contributing to this project, you can fork the repo and make pull
 ### Step 4: Setup the server
 
 * `pipenv shell` (do this every time you want to run the server)
-* `cd ./ratatoskr`
+* `cd ./hallpass`
 * `python manage.py make-migrations`
 * `python manage.py migrate`
 
