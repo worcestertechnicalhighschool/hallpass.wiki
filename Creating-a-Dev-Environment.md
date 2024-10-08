@@ -19,24 +19,21 @@ If you plan on contributing to this project, you can fork the repo and make pull
 * Run `cd ./hallpass`
 * Run `code .` to open VSCode in the current directory
 
-### Step 3: Setup your virtual environment
+### Step 2: Setup your virtual environment
+* Run `pip3 install pipenv`
+* Run `python3 -m pipenv install`
 
-* In a terminal, run `pipenv install`
-
-### Step 4: Setup the server
-
-* `pipenv shell` (do this every time you want to run the server)
+### Step 3: Setup the server
+* `python3 -m pipenv shell` (do this every time you want to run the server)
 * `cd ./hallpass`
-* `python manage.py make-migrations`
-* `python manage.py migrate`
+* `python3 manage.py make-migrations`
+* `python3 manage.py migrate`
 
-### Step 5: Setup the Social-Auth (Google)
+### Step 4: Setup the Social-Auth (Google)
+* `python3 manage.py initsocialapp` Answer the prompts to proceed
 
-* `python manage.py initsocialapp` Answer the prompts to proceed
-
-### Step 6: Run the server
-
-* `python manage.py runserver`
+### Step 5: Run the server
+* `python3 manage.py runserver`
 
 
 
